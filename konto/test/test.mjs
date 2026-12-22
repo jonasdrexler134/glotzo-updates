@@ -37,6 +37,7 @@ assert.equal((await ruf('PUT', '/dok/zugross', { rev: 0, daten: 'A'.repeat(1_400
 const f = await ruf('POST', '/neu', { ...neu, name: name + 'b' });
 assert.deepEqual((await ruf('GET', '/stand', null, f.token)).doks, {});
 assert.equal((await ruf('GET', '/dok/' + k, null, f.token)).daten, null);
+assert.equal((await ruf('DELETE', '/konto', null, f.token)).s, 200);
 // QR
 const id = 'abcdefgh' + String(Date.now()).slice(-8), qk = S.zufall(32);
 assert.equal((await ruf('POST', '/paar', { id })).s, 200);
