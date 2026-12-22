@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "build": 4,
+    "version": "1.2.0",
+    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo.ipa",
+    "sha256": "a16d2bbfc9b9e05e837ab9341bdfab855198bbcd3add0b829e3a83daa205e80d",
+    "size": 47820872
+  },
+  "samsung": {
+    "build": 4,
+    "version": "1.2.0",
+    "url": ""
+  }
+}

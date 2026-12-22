@@ -1,0 +1,31 @@
+{
+  "name": "Glotzo",
+  "identifier": "de.glotzo.source",
+  "iconURL": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/icon.png",
+  "apps": [
+    {
+      "name": "Glotzo",
+      "bundleIdentifier": "de.glotzo.player",
+      "developerName": "Glotzo",
+      "localizedDescription": "IPTV-Player ohne eigene Sender.",
+      "iconURL": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Wird nur gebraucht, wenn dein IPTV-Server im eigenen Heimnetz steht."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-22",
+          "localizedDescription": "Glotzo hält sich ab jetzt selbst aktuell.",
+          "downloadURL": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo.ipa",
+          "size": 47820872,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ]
+}
