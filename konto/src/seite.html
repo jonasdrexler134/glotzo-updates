@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Glotzo anmelden</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#3b1d6e,#18082e 60%,#3d1420);color:#fff8ee;font:17px/1.45 system-ui,sans-serif}
+main{max-width:400px;margin:0 auto;padding:56px 20px}h1{font-size:34px;font-weight:600;margin:0 0 10px}p{color:#e3d3e6;margin:0 0 24px}
+label{display:block;font-size:15px;color:#e3d3e6;margin:0 0 14px}input{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:14px 16px;border:0;border-radius:12px;background:#ffffff2b;color:inherit;font:inherit}
+input:focus{background:#fff8ee;color:#1c0a30;outline:0}button{width:100%;padding:15px;border:0;border-radius:12px;background:#fff8ee;color:#1c0a30;font:600 18px system-ui}button:disabled{opacity:.5}
+#m{margin:18px 0 0;color:#ffb4a8}
+</style>
+<main>
+<h1>Glotzo</h1>
+<p id="t">Melde dich an, dann übernimmt dein Fernseher deine Zugänge, Gruppen und Favoriten.</p>
+<form id="f">
+<label>Name deines Glotzo-Kontos<input id="n" autocomplete="username" autocapitalize="none" required></label>
+<label>Passwort<input id="p" type="password" autocomplete="current-password" required></label>
+<button id="b">Fernseher anmelden</button>
+</form>
+<div id="m" role="alert"></div>
+</main>
+<script>/*SCHLUESSEL*/</script>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, h = location.hash.slice(1).split('.');
+  function ende(t) { $('t').textContent = t; $('f').remove(); }
+  if (h.length !== 2 || !/^[A-Za-z0-9]{16}$/.test(h[0])) return ende('Öffne diese Seite über den QR-Code, den Glotzo auf dem Fernseher zeigt.');
+  function post(p, o) {
+    return fetch(p, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o) }).then(function (r) {
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.fehler); return j; });
+    });
+  }
+  $('f').onsubmit = function (ev) {
+    ev.preventDefault();
+    $('b').disabled = true; $('m').textContent = '';
+    var n = $('n').value, s;
+    Schluessel.ausPasswort(n, $('p').value).then(function (x) { s = x; return post('/an', { name: Schluessel.name(n), auth: x.auth, geraet: 'Fernseher' }); })
+      .then(function (r) {
+        return Schluessel.auf(s.schloss, r.wrap).then(function (k) {
+          return Schluessel.zuJson(Schluessel.un64(h[1].replace(/-/g, '+').replace(/_/g, '/')), { name: Schluessel.name(n), token: r.token, k: Schluessel.b64(k) });
+        });
+      })
+      .then(function (d) { return post('/paar/' + h[0], { daten: d }); })
+      .then(function () { ende('Fertig. Dein Fernseher meldet sich jetzt an, du kannst diese Seite schließen.'); })
+      .catch(function (e) { $('m').textContent = e.message || 'Das hat nicht geklappt.'; $('b').disabled = false; });
+  };
+})();
+</script>
+</html>

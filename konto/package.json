@@ -1,0 +1,7 @@
+{
+  "name": "glotzo-konto",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "vor": "cp src/schluessel.js src/schluessel.txt", "test": "node test/test.mjs" },
+  "devDependencies": { "wrangler": "^4" }
+}
