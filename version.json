@@ -8,8 +8,8 @@
     "size": 47820872
   },
   "samsung": {
-    "build": 4,
-    "version": "1.2.0",
-    "url": ""
+    "build": 5,
+    "version": "1.2.1",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-5.json"
   }
 }
