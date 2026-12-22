@@ -8,9 +8,9 @@
     "size": 47820872
   },
   "samsung": {
-    "build": 6,
-    "version": "1.3.0",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-6.json"
+    "build": 7,
+    "version": "1.3.1",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-7.json"
   },
   "android": {
     "build": 6,
