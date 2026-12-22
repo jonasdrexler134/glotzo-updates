@@ -13,12 +13,12 @@
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-5.json"
   },
   "android": {
-    "build": 4,
-    "version": "1.2.0",
-    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
-    "url": "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo.apk",
-    "sha256": "ed41d67dc1d9978cb126fc21eb0bfc0689ca04f21d50d46c6fade82c248945bf",
-    "size": 8387959
+    "build": 5,
+    "version": "1.2.1",
+    "notes": "Probe-Update, es ändert nur die Versionsnummer.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo-1.2.1.apk",
+    "sha256": "d4ca04e6fd0026593a9c44a12800198a54555db634b72702c5c64efde84d1bce",
+    "size": 8387953
   },
   "windows": {
     "build": 4,
