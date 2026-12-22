@@ -8,17 +8,17 @@
     "size": 47820872
   },
   "samsung": {
-    "build": 5,
-    "version": "1.2.1",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-5.json"
+    "build": 6,
+    "version": "1.3.0",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-6.json"
   },
   "android": {
-    "build": 5,
-    "version": "1.2.1",
-    "notes": "Probe-Update, es ändert nur die Versionsnummer.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo-1.2.1.apk",
-    "sha256": "d4ca04e6fd0026593a9c44a12800198a54555db634b72702c5c64efde84d1bce",
-    "size": 8387953
+    "build": 6,
+    "version": "1.3.0",
+    "notes": "Neues Design, Glotzo-Konto für alle Geräte, Programmübersicht, eigene Sendergruppen, Downloads und vieles mehr.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-1.3.0.apk",
+    "sha256": "828f49ae598aa215d3b368a815073c5d1d53cbf9788c89722e6a6ad0eccb5f13",
+    "size": 8666830
   },
   "windows": {
     "build": 4,
