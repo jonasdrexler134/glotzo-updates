@@ -17,12 +17,12 @@
       },
       "versions": [
         {
-          "version": "1.2.0",
-          "buildVersion": "4",
+          "version": "1.3.0",
+          "buildVersion": "6",
           "date": "2026-12-22",
-          "localizedDescription": "Glotzo hält sich ab jetzt selbst aktuell.",
-          "downloadURL": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo.ipa",
-          "size": 47820872,
+          "localizedDescription": "Neues Design, Glotzo-Konto für alle Geräte, Programmübersicht, eigene Sendergruppen, Downloads und vieles mehr.",
+          "downloadURL": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo.ipa",
+          "size": 48500655,
           "minOSVersion": "16.0"
         }
       ]

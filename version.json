@@ -1,11 +1,11 @@
 {
   "ios": {
-    "build": 4,
-    "version": "1.2.0",
-    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v4/Glotzo.ipa",
-    "sha256": "a16d2bbfc9b9e05e837ab9341bdfab855198bbcd3add0b829e3a83daa205e80d",
-    "size": 47820872
+    "build": 6,
+    "version": "1.3.0",
+    "notes": "Neues Design, Glotzo-Konto für alle Geräte, Programmübersicht, eigene Sendergruppen, Downloads und vieles mehr.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo.ipa",
+    "sha256": "bc9a005875b7acf9c9596046ee10ef98ea5f69042b09e0b1ebaab064f68f85bf",
+    "size": 48500655
   },
   "samsung": {
     "build": 8,
