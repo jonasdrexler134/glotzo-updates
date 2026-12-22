@@ -11,5 +11,28 @@
     "build": 5,
     "version": "1.2.1",
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-5.json"
+  },
+  "android": {
+    "build": 4,
+    "version": "1.2.0",
+    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
+    "url": "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo.apk",
+    "sha256": "ed41d67dc1d9978cb126fc21eb0bfc0689ca04f21d50d46c6fade82c248945bf",
+    "size": 8387959
+  },
+  "windows": {
+    "build": 4,
+    "version": "1.2.0",
+    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
+    "url": "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip",
+    "sha256": "d144d95e1488524d7d696b93e82b942cbbe24a72893ff93e8446d1798ed7cede",
+    "size": 107599948,
+    "parts": [
+      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.1",
+      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.2",
+      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.3",
+      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.4",
+      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.5"
+    ]
   }
 }
