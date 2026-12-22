@@ -21,18 +21,18 @@
     "size": 8666830
   },
   "windows": {
-    "build": 4,
-    "version": "1.2.0",
-    "notes": "Glotzo hält sich ab jetzt selbst aktuell.",
-    "url": "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip",
-    "sha256": "d144d95e1488524d7d696b93e82b942cbbe24a72893ff93e8446d1798ed7cede",
-    "size": 107599948,
+    "build": 6,
+    "version": "1.3.0",
+    "notes": "Neues Design, Glotzo-Konto für alle Geräte, Programmübersicht, eigene Sendergruppen, Downloads und vieles mehr.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip",
+    "sha256": "fce5a27640a99605896cbd64189aa45b589eac1120595ef76c0369e97e98fd6d",
+    "size": 108276917,
     "parts": [
-      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.1",
-      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.2",
-      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.3",
-      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.4",
-      "https://github.com/jonasdrexler134/glotzo-updates/releases/download/dateien-4/Glotzo-Windows.zip.5"
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip.1",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip.2",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip.3",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip.4",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-Windows.zip.5"
     ]
   }
 }
