@@ -1,6 +1,9 @@
 {
   "name": "glotzo",
   "main": "src/index.js",
+  // Die Adresse ….workers.dev bleibt auch nach einem neuen Aufbau eingeschaltet
+  "workers_dev": true,
+  "preview_urls": false,
   "compatibility_date": "2026-12-01",
   "rules": [{ "type": "Text", "globs": ["**/*.html", "**/*.txt"], "fallthrough": false }],
   "d1_databases": [{ "binding": "DB", "database_name": "glotzo", "database_id": "00000000-0000-0000-0000-000000000000" }]
