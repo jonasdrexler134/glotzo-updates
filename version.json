@@ -8,9 +8,9 @@
     "size": 48500655
   },
   "samsung": {
-    "build": 10,
-    "version": "1.5.0",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-10.json"
+    "build": 11,
+    "version": "1.6.0",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-11.json"
   },
   "android": {
     "build": 10,
@@ -21,18 +21,18 @@
     "size": 8682630
   },
   "windows": {
-    "build": 10,
-    "version": "1.5.0",
-    "notes": "„Weiterschauen“ merkt sich Filme zuverlässig, Einschlaf-Timer, Erinnerungen an Sendungen, Ersatz bei gestörten Sendern.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip",
-    "sha256": "443a062172c2ad40f02cfa7907a5b3e3dd7d09b75a3c5a2334df36608b1d3c2b",
-    "size": 108331411,
+    "build": 11,
+    "version": "1.6.0",
+    "notes": "„Von Anfang an“ bei Sendungen (wenn dein Anbieter ein Archiv hat), gemerkte Sender als eigene Gruppe, bessere Suche, verständliche Fehlermeldungen und viele Fehler behoben.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip",
+    "sha256": "084be3050083c124111b9100fa0f5b1787fc9288c4bf02b89b0e272d293222a4",
+    "size": 108364396,
     "parts": [
-      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip.1",
-      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip.2",
-      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip.3",
-      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip.4",
-      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-Windows.zip.5"
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip.1",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip.2",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip.3",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip.4",
+      "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-Windows.zip.5"
     ]
   }
 }
