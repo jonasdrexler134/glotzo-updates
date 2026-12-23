@@ -13,11 +13,11 @@
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-10.json"
   },
   "android": {
-    "build": 9,
-    "version": "1.4.0",
-    "notes": "„Weiterschauen“ bei Filmen und Serien, das Bild läuft beim Spulen mit, eigene Lautstärke bis „Sehr laut“.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v9/Glotzo-1.4.0.apk",
-    "sha256": "6fb75bd58f3d1f27bcbfbdec625ab4462e00eac03ce50ab9496851a77cdae5b5",
+    "build": 10,
+    "version": "1.5.0",
+    "notes": "„Weiterschauen“ merkt sich Filme zuverlässig, Einschlaf-Timer, Erinnerungen an Sendungen, Ersatz bei gestörten Sendern.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-1.5.0.apk",
+    "sha256": "37fc3fd7f0dc17780b217954579e10667120ce7342edad586b75b9fca3686f81",
     "size": 8682630
   },
   "windows": {
