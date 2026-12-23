@@ -13,12 +13,12 @@
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-9.json"
   },
   "android": {
-    "build": 6,
-    "version": "1.3.0",
-    "notes": "Neues Design, Glotzo-Konto für alle Geräte, Programmübersicht, eigene Sendergruppen, Downloads und vieles mehr.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v6/Glotzo-1.3.0.apk",
-    "sha256": "828f49ae598aa215d3b368a815073c5d1d53cbf9788c89722e6a6ad0eccb5f13",
-    "size": 8666830
+    "build": 9,
+    "version": "1.4.0",
+    "notes": "„Weiterschauen“ bei Filmen und Serien, das Bild läuft beim Spulen mit, eigene Lautstärke bis „Sehr laut“.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v9/Glotzo-1.4.0.apk",
+    "sha256": "6fb75bd58f3d1f27bcbfbdec625ab4462e00eac03ce50ab9496851a77cdae5b5",
+    "size": 8682630
   },
   "windows": {
     "build": 9,
