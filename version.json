@@ -13,12 +13,12 @@
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-11.json"
   },
   "android": {
-    "build": 10,
-    "version": "1.5.0",
-    "notes": "„Weiterschauen“ merkt sich Filme zuverlässig, Einschlaf-Timer, Erinnerungen an Sendungen, Ersatz bei gestörten Sendern.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v10/Glotzo-1.5.0.apk",
-    "sha256": "37fc3fd7f0dc17780b217954579e10667120ce7342edad586b75b9fca3686f81",
-    "size": 8682630
+    "build": 11,
+    "version": "1.6.0",
+    "notes": "„Von Anfang an“ bei Sendungen (wenn dein Anbieter ein Archiv hat), gemerkte Sender als eigene Gruppe, bessere Suche, verständliche Fehlermeldungen und viele Fehler behoben.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-1.6.0.apk",
+    "sha256": "1d37d9a465d81f1edd98612f6e13ec0ba1d48409dfaff41bd44137758ab79cb6",
+    "size": 8699014
   },
   "windows": {
     "build": 11,
