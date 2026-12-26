@@ -13,11 +13,11 @@
     "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/main/samsung-11.json"
   },
   "android": {
-    "build": 11,
-    "version": "1.6.0",
-    "notes": "„Von Anfang an“ bei Sendungen (wenn dein Anbieter ein Archiv hat), gemerkte Sender als eigene Gruppe, bessere Suche, verständliche Fehlermeldungen und viele Fehler behoben.",
-    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v11/Glotzo-1.6.0.apk",
-    "sha256": "1d37d9a465d81f1edd98612f6e13ec0ba1d48409dfaff41bd44137758ab79cb6",
+    "build": 12,
+    "version": "1.6.1",
+    "notes": "Die Suche öffnet ohne Tastatur, „Zuletzt gesucht“ ist sofort erreichbar. Zum Schreiben auf dem Suchfeld OK drücken.",
+    "url": "https://raw.githubusercontent.com/jonasdrexler134/glotzo-updates/v12/Glotzo-1.6.1.apk",
+    "sha256": "e84a4862ae0c6205d3239926ad6419e280863bc9164e33b7815df0ecb80d2c24",
     "size": 8699014
   },
   "windows": {
